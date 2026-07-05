@@ -1,0 +1,8 @@
+&general
+sys_name="BSA_betanin",
+startframe=1, endframe=501, interval=10,
+temperature=300.15,
+/
+&gb
+igb=5, saltcon=0.150,
+/

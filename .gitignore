@@ -1,0 +1,32 @@
+# GROMACS 运行产生的大文件（不入库）
+*.trr
+*.xtc
+*.edr
+*.cpt
+*.tpr
+*.gro
+*.log
+# 保留示例/最小结构可手动 add -f
+step*.pdb
+\#*\#
+*.tng
+
+# 轨迹与分析中间产物（根目录运行时产生的大文件）
+*.xvg
+*.dx
+*.ndx
+
+# 但保留 assets/data/ 下的小体积分析数据，供复现绘图
+!assets/data/*.xvg
+
+# 系统与编辑器
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+
+# 凭据，绝不入库
+*.token
+*_token*
+.env
+secrets*

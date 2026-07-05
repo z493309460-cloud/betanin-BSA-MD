@@ -1,0 +1,13 @@
+&general
+sys_name="BSA_betanin_decomp",
+startframe=1, endframe=501, interval=20,
+temperature=300.15,
+/
+&gb
+igb=5, saltcon=0.150,
+/
+&decomp
+idecomp=2,
+dec_verbose=0,
+print_res="within 5",
+/
